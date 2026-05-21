@@ -4,8 +4,8 @@
 
 E 块负责把 A/B/C/D 四个模块整合成可运行系统：
 
-- A 数据层：提供球员基础数据与统计数据
-- B 特征工程：输出能力特征向量
+- A 数据层：提供 100 名球员的基础数据与 12 项扩展统计
+- B 特征工程：输出 25 维能力特征向量
 - C AI 分析：输出聚类、相似度、趋势、解释性分析
 - D 可视化层：消费 API 并渲染 Dashboard
 - E 集成层：统一接口、统一响应、健康检查、部署与性能优化
@@ -104,7 +104,9 @@ frontend/player-profiling-dashboard/
 
 - `/api/v1/players/{player_id}/profile`
 - `/api/v1/players/{player_id}/dashboard`
-- `/api/v1/players/compare?player1=123&player2=456`
+- `/api/v1/players/compare?player1=adebaba01&player2=antetgi01`
+- `/api/v1/analytics/overview`
+- `/api/v1/players`
 
 ## 4. 统一响应格式
 
@@ -122,11 +124,37 @@ frontend/player-profiling-dashboard/
 
 ## 5. 联调检查清单
 
-- 后端服务可以启动：`cd backend/player-profiling-api && uvicorn main:app --reload`
+- 后端服务可以启动：`cd backend/player-profiling-api && python -m uvicorn main:app --reload`
 - `/api/v1/health` 返回 `status=ok`
-- mock 球员 `123` 能返回完整 profile
-- mock 球员 `456` 能参与 compare
+- 真实数据球员 `adebaba01` 能返回完整 profile
+- 真实数据球员 `antetgi01` 能参与 compare
 - 不存在的球员返回 404
 - 前端只依赖 `/api/v1` 下的接口
 - 新模型输出必须先更新 `docs/project/Data Contract Table.md`
 - 真实数据文件存在时，`/api/v1/health` 中 `data_source.active_source` 应为 `real`
+- `/api/v1/analytics/overview` 能返回 `players / features / analytics`
+- `/api/v1/players` 能返回 100 名球员，且球员对象包含 `position / age / minutes / fg_pct / three_pct / ft_pct`
+- 前端页面 `http://127.0.0.1:8080` 可以加载能力雷达图、散点图、趋势图、相似网络图和评分对比图
+
+## 6. 当前 E 块最终接线
+
+```text
+data/pipeline.py
+   -> data/processed/players.json
+   -> data/processed/players.csv
+
+models/feature_engineering/pipeline.py
+   -> models/feature_engineering/output/feature_vectors.json  # 25 维向量
+   -> models/feature_engineering/output/feature_metadata.json
+
+models/ml_analytics/pipeline.py
+   -> models/ml_analytics/output/analytics_bundle.json
+
+backend/player-profiling-api
+   -> 读取 data/ 与 models/ 输出
+   -> 暴露 /api/v1/players 与 /api/v1/analytics/overview
+
+frontend/player-profiling-dashboard
+   -> 消费 /api/v1/analytics/overview
+   -> 渲染完整 Dashboard，包括 8 项聚合评分和扩展原始统计
+```

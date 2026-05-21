@@ -15,6 +15,18 @@ paths:
   # =========================
   # Player Core Resource
   # =========================
+  /players:
+    get:
+      tags: [Player]
+      summary: 获取全部球员列表
+      responses:
+        "200":
+          description: success
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiResponse_PlayerList"
+
   /players/{player_id}:
     get:
       tags: [Player]
@@ -147,6 +159,17 @@ paths:
               schema:
                 $ref: "#/components/schemas/ApiResponse_Comparison"
 
+  /analytics/overview:
+    get:
+      tags: [Dashboard]
+      summary: 获取前端 Dashboard 全量聚合数据
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiResponse_AnalyticsOverview"
+
 # =========================
 # Components
 # =========================
@@ -211,6 +234,34 @@ components:
             points: { type: number }
             assists: { type: number }
             rebounds: { type: number }
+        name:
+          type: string
+        team:
+          type: string
+        position:
+          type: string
+        age:
+          type: integer
+        games_played:
+          type: integer
+        minutes:
+          type: number
+        fg_pct:
+          type: number
+        three_pct:
+          type: number
+        ft_pct:
+          type: number
+        offensive_rebounds:
+          type: number
+        defensive_rebounds:
+          type: number
+        steals:
+          type: number
+        blocks:
+          type: number
+        turnovers:
+          type: number
 
     ApiResponse_Player:
       allOf:
@@ -219,6 +270,16 @@ components:
           properties:
             data:
               $ref: "#/components/schemas/Player"
+
+    ApiResponse_PlayerList:
+      allOf:
+        - $ref: "#/components/schemas/ApiResponse_Generic"
+        - type: object
+          properties:
+            data:
+              type: array
+              items:
+                $ref: "#/components/schemas/Player"
 
     # =====================
     # Feature Vector
@@ -230,8 +291,14 @@ components:
           type: string
         vector:
           type: array
+          minItems: 25
+          maxItems: 25
           items:
             type: number
+        raw_stats:
+          type: object
+        derived_features:
+          type: object
 
     ApiResponse_FeatureVector:
       allOf:
@@ -357,6 +424,29 @@ components:
           properties:
             points: { type: number }
             assists: { type: number }
+            rebounds: { type: number }
+
+    AnalyticsOverview:
+      type: object
+      properties:
+        players:
+          type: array
+          items:
+            $ref: "#/components/schemas/Player"
+        features:
+          type: array
+          items:
+            $ref: "#/components/schemas/FeatureVector"
+        analytics:
+          type: object
+
+    ApiResponse_AnalyticsOverview:
+      allOf:
+        - $ref: "#/components/schemas/ApiResponse_Generic"
+        - type: object
+          properties:
+            data:
+              $ref: "#/components/schemas/AnalyticsOverview"
 
     ApiResponse_Comparison:
       allOf:

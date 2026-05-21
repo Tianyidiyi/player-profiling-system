@@ -30,6 +30,20 @@ class DataSwitcher:
         }
 
     @staticmethod
+    def get_all_players():
+        real_players = load_real_players()
+        if real_players:
+            return {
+                "source": "real",
+                "data": list(real_players.values())
+            }
+
+        return {
+            "source": "mock",
+            "data": list(PLAYERS.values())
+        }
+
+    @staticmethod
     def get_data_status():
         real_players = load_real_players()
         return {

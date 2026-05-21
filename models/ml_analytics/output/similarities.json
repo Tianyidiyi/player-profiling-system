@@ -1,0 +1,804 @@
+{
+  "similarities": [
+    {
+      "player_id": "adebaba01",
+      "similar_players": [
+        "townska01",
+        "sengual01",
+        "sabondo01"
+      ]
+    },
+    {
+      "player_id": "antetgi01",
+      "similar_players": [
+        "davisan02",
+        "zubaciv01",
+        "willizi01"
+      ]
+    },
+    {
+      "player_id": "anunoog01",
+      "similar_players": [
+        "oubreke01",
+        "bridgmi01",
+        "murphtr02"
+      ]
+    },
+    {
+      "player_id": "avdijde01",
+      "similar_players": [
+        "washipj01",
+        "mathube01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "ballla01",
+      "similar_players": [
+        "moranja01",
+        "youngtr01",
+        "cunnica01"
+      ]
+    },
+    {
+      "player_id": "banchpa01",
+      "similar_players": [
+        "barrerj01",
+        "tatumja01",
+        "antetgi01"
+      ]
+    },
+    {
+      "player_id": "banede01",
+      "similar_players": [
+        "reaveau01",
+        "murraja01",
+        "garlada01"
+      ]
+    },
+    {
+      "player_id": "barnesc01",
+      "similar_players": [
+        "johnsja05",
+        "sengual01",
+        "adebaba01"
+      ]
+    },
+    {
+      "player_id": "barrerj01",
+      "similar_players": [
+        "banchpa01",
+        "kuzmaky01",
+        "brownja02"
+      ]
+    },
+    {
+      "player_id": "bealbr01",
+      "similar_players": [
+        "powelno01",
+        "mccolcj01",
+        "vassede01"
+      ]
+    },
+    {
+      "player_id": "beaslma01",
+      "similar_players": [
+        "grimequ01",
+        "vassede01",
+        "huntede01"
+      ]
+    },
+    {
+      "player_id": "bookede01",
+      "similar_players": [
+        "herroty01",
+        "brunsja01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "braunch01",
+      "similar_players": [
+        "portemi01",
+        "bridgmi01",
+        "anunoog01"
+      ]
+    },
+    {
+      "player_id": "bridgmi01",
+      "similar_players": [
+        "derozde01",
+        "anunoog01",
+        "whitede01"
+      ]
+    },
+    {
+      "player_id": "bridgmi02",
+      "similar_players": [
+        "markkla01",
+        "mathube01",
+        "murphtr02"
+      ]
+    },
+    {
+      "player_id": "brownja02",
+      "similar_players": [
+        "foxde01",
+        "wagnefr01",
+        "tatumja01"
+      ]
+    },
+    {
+      "player_id": "brunsja01",
+      "similar_players": [
+        "bookede01",
+        "herroty01",
+        "lavinza01"
+      ]
+    },
+    {
+      "player_id": "butleji01",
+      "similar_players": [
+        "oubreke01",
+        "leonaka01",
+        "derozde01"
+      ]
+    },
+    {
+      "player_id": "castlst01",
+      "similar_players": [
+        "grimequ01",
+        "sharpsh01",
+        "kuminjo01"
+      ]
+    },
+    {
+      "player_id": "clarkjo01",
+      "similar_players": [
+        "quickim01",
+        "mccaija01",
+        "sextoco01"
+      ]
+    },
+    {
+      "player_id": "collijo01",
+      "similar_players": [
+        "mobleev01",
+        "porzikr01",
+        "holmgch01"
+      ]
+    },
+    {
+      "player_id": "cunnica01",
+      "similar_players": [
+        "youngtr01",
+        "ballla01",
+        "edwaran01"
+      ]
+    },
+    {
+      "player_id": "curryst01",
+      "similar_players": [
+        "lillada01",
+        "irvinky01",
+        "hardeja01"
+      ]
+    },
+    {
+      "player_id": "davisan02",
+      "similar_players": [
+        "wembavi01",
+        "townska01",
+        "antetgi01"
+      ]
+    },
+    {
+      "player_id": "derozde01",
+      "similar_players": [
+        "bridgmi01",
+        "johnsca02",
+        "whitede01"
+      ]
+    },
+    {
+      "player_id": "doncilu01",
+      "similar_players": [
+        "foxde01",
+        "tatumja01",
+        "jokicni01"
+      ]
+    },
+    {
+      "player_id": "duranke01",
+      "similar_players": [
+        "jamesle01",
+        "lavinza01",
+        "curryst01"
+      ]
+    },
+    {
+      "player_id": "edwaran01",
+      "similar_players": [
+        "herroty01",
+        "cunnica01",
+        "gilgesh01"
+      ]
+    },
+    {
+      "player_id": "embiijo01",
+      "similar_players": [
+        "ingrabr01",
+        "collijo01",
+        "davisan02"
+      ]
+    },
+    {
+      "player_id": "foxde01",
+      "similar_players": [
+        "maxeyty01",
+        "murraja01",
+        "bookede01"
+      ]
+    },
+    {
+      "player_id": "garlada01",
+      "similar_players": [
+        "poolejo01",
+        "reaveau01",
+        "whiteco01"
+      ]
+    },
+    {
+      "player_id": "georgke01",
+      "similar_players": [
+        "monkma01",
+        "greenja05",
+        "simonan01"
+      ]
+    },
+    {
+      "player_id": "georgpa01",
+      "similar_players": [
+        "leonaka01",
+        "murrade01",
+        "oubreke01"
+      ]
+    },
+    {
+      "player_id": "gilgesh01",
+      "similar_players": [
+        "edwaran01",
+        "maxeyty01",
+        "foxde01"
+      ]
+    },
+    {
+      "player_id": "gordoaa01",
+      "similar_players": [
+        "huntede01",
+        "johnsca02",
+        "wiggian01"
+      ]
+    },
+    {
+      "player_id": "greenja05",
+      "similar_players": [
+        "sharpsh01",
+        "whiteco01",
+        "georgke01"
+      ]
+    },
+    {
+      "player_id": "grimequ01",
+      "similar_players": [
+        "beaslma01",
+        "castlst01",
+        "vassede01"
+      ]
+    },
+    {
+      "player_id": "halibty01",
+      "similar_players": [
+        "murraja01",
+        "garlada01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "hardeja01",
+      "similar_players": [
+        "youngtr01",
+        "lillada01",
+        "curryst01"
+      ]
+    },
+    {
+      "player_id": "herroty01",
+      "similar_players": [
+        "reaveau01",
+        "bookede01",
+        "whiteco01"
+      ]
+    },
+    {
+      "player_id": "holmgch01",
+      "similar_players": [
+        "porzikr01",
+        "turnemy01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "huntede01",
+      "similar_players": [
+        "johnsca02",
+        "mathube01",
+        "gordoaa01"
+      ]
+    },
+    {
+      "player_id": "ingrabr01",
+      "similar_players": [
+        "millebr02",
+        "embiijo01",
+        "thomaca02"
+      ]
+    },
+    {
+      "player_id": "irvinky01",
+      "similar_players": [
+        "lillada01",
+        "murraja01",
+        "curryst01"
+      ]
+    },
+    {
+      "player_id": "iveyja01",
+      "similar_players": [
+        "mccaija01",
+        "quickim01",
+        "thomaca02"
+      ]
+    },
+    {
+      "player_id": "jacksja02",
+      "similar_players": [
+        "turnemy01",
+        "porzikr01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "jamesle01",
+      "similar_players": [
+        "duranke01",
+        "hardeja01",
+        "jokicni01"
+      ]
+    },
+    {
+      "player_id": "johnsca02",
+      "similar_players": [
+        "huntede01",
+        "markkla01",
+        "murphtr02"
+      ]
+    },
+    {
+      "player_id": "johnsja05",
+      "similar_players": [
+        "barnesc01",
+        "davisan02",
+        "doncilu01"
+      ]
+    },
+    {
+      "player_id": "jokicni01",
+      "similar_players": [
+        "townska01",
+        "sabondo01",
+        "doncilu01"
+      ]
+    },
+    {
+      "player_id": "kuminjo01",
+      "similar_players": [
+        "castlst01",
+        "kuzmaky01",
+        "grimequ01"
+      ]
+    },
+    {
+      "player_id": "kuzmaky01",
+      "similar_players": [
+        "kuminjo01",
+        "barrerj01",
+        "beaslma01"
+      ]
+    },
+    {
+      "player_id": "lavinza01",
+      "similar_players": [
+        "herroty01",
+        "brunsja01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "leonaka01",
+      "similar_players": [
+        "georgpa01",
+        "powelno01",
+        "butleji01"
+      ]
+    },
+    {
+      "player_id": "lillada01",
+      "similar_players": [
+        "curryst01",
+        "irvinky01",
+        "bookede01"
+      ]
+    },
+    {
+      "player_id": "markkla01",
+      "similar_players": [
+        "johnsca02",
+        "huntede01",
+        "mathube01"
+      ]
+    },
+    {
+      "player_id": "mathube01",
+      "similar_players": [
+        "huntede01",
+        "sharpsh01",
+        "grimequ01"
+      ]
+    },
+    {
+      "player_id": "maxeyty01",
+      "similar_players": [
+        "foxde01",
+        "murraja01",
+        "gilgesh01"
+      ]
+    },
+    {
+      "player_id": "mccaija01",
+      "similar_players": [
+        "quickim01",
+        "thomaca02",
+        "sextoco01"
+      ]
+    },
+    {
+      "player_id": "mccolcj01",
+      "similar_players": [
+        "bealbr01",
+        "powelno01",
+        "beaslma01"
+      ]
+    },
+    {
+      "player_id": "millebr02",
+      "similar_players": [
+        "ingrabr01",
+        "murphtr02",
+        "thomaca02"
+      ]
+    },
+    {
+      "player_id": "mitchdo01",
+      "similar_players": [
+        "garlada01",
+        "poolejo01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "mobleev01",
+      "similar_players": [
+        "sengual01",
+        "holmgch01",
+        "washipj01"
+      ]
+    },
+    {
+      "player_id": "monkma01",
+      "similar_players": [
+        "simonan01",
+        "georgke01",
+        "whiteco01"
+      ]
+    },
+    {
+      "player_id": "moranja01",
+      "similar_players": [
+        "ballla01",
+        "youngtr01",
+        "cunnica01"
+      ]
+    },
+    {
+      "player_id": "murphtr02",
+      "similar_players": [
+        "wagnefr01",
+        "millebr02",
+        "johnsca02"
+      ]
+    },
+    {
+      "player_id": "murrade01",
+      "similar_players": [
+        "georgpa01",
+        "doncilu01",
+        "suggsja01"
+      ]
+    },
+    {
+      "player_id": "murraja01",
+      "similar_players": [
+        "reaveau01",
+        "maxeyty01",
+        "halibty01"
+      ]
+    },
+    {
+      "player_id": "oubreke01",
+      "similar_players": [
+        "anunoog01",
+        "washipj01",
+        "wiggian01"
+      ]
+    },
+    {
+      "player_id": "poolejo01",
+      "similar_players": [
+        "garlada01",
+        "simonan01",
+        "whiteco01"
+      ]
+    },
+    {
+      "player_id": "portemi01",
+      "similar_players": [
+        "siakapa01",
+        "mathube01",
+        "braunch01"
+      ]
+    },
+    {
+      "player_id": "porzikr01",
+      "similar_players": [
+        "holmgch01",
+        "turnemy01",
+        "collijo01"
+      ]
+    },
+    {
+      "player_id": "powelno01",
+      "similar_players": [
+        "bealbr01",
+        "mccolcj01",
+        "mitchdo01"
+      ]
+    },
+    {
+      "player_id": "quickim01",
+      "similar_players": [
+        "mccaija01",
+        "clarkjo01",
+        "thomaca02"
+      ]
+    },
+    {
+      "player_id": "randlju01",
+      "similar_players": [
+        "sabondo01",
+        "avdijde01",
+        "vucevni01"
+      ]
+    },
+    {
+      "player_id": "reaveau01",
+      "similar_players": [
+        "murraja01",
+        "herroty01",
+        "whiteco01"
+      ]
+    },
+    {
+      "player_id": "sabondo01",
+      "similar_players": [
+        "townska01",
+        "vucevni01",
+        "adebaba01"
+      ]
+    },
+    {
+      "player_id": "sengual01",
+      "similar_players": [
+        "zubaciv01",
+        "adebaba01",
+        "barnesc01"
+      ]
+    },
+    {
+      "player_id": "sextoco01",
+      "similar_players": [
+        "mccaija01",
+        "garlada01",
+        "quickim01"
+      ]
+    },
+    {
+      "player_id": "sharpsh01",
+      "similar_players": [
+        "castlst01",
+        "greenja05",
+        "mathube01"
+      ]
+    },
+    {
+      "player_id": "siakapa01",
+      "similar_players": [
+        "portemi01",
+        "vucevni01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "simonan01",
+      "similar_players": [
+        "whiteco01",
+        "monkma01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "suggsja01",
+      "similar_players": [
+        "poolejo01",
+        "murrade01",
+        "millebr02"
+      ]
+    },
+    {
+      "player_id": "tatumja01",
+      "similar_players": [
+        "doncilu01",
+        "edwaran01",
+        "banchpa01"
+      ]
+    },
+    {
+      "player_id": "thomaca02",
+      "similar_players": [
+        "quickim01",
+        "mccaija01",
+        "millebr02"
+      ]
+    },
+    {
+      "player_id": "townska01",
+      "similar_players": [
+        "sabondo01",
+        "adebaba01",
+        "vucevni01"
+      ]
+    },
+    {
+      "player_id": "turnemy01",
+      "similar_players": [
+        "porzikr01",
+        "jacksja02",
+        "holmgch01"
+      ]
+    },
+    {
+      "player_id": "vassede01",
+      "similar_players": [
+        "grimequ01",
+        "beaslma01",
+        "sharpsh01"
+      ]
+    },
+    {
+      "player_id": "vucevni01",
+      "similar_players": [
+        "townska01",
+        "sabondo01",
+        "siakapa01"
+      ]
+    },
+    {
+      "player_id": "wagnefr01",
+      "similar_players": [
+        "murphtr02",
+        "maxeyty01",
+        "foxde01"
+      ]
+    },
+    {
+      "player_id": "washipj01",
+      "similar_players": [
+        "turnemy01",
+        "avdijde01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "wembavi01",
+      "similar_players": [
+        "davisan02",
+        "holmgch01",
+        "mobleev01"
+      ]
+    },
+    {
+      "player_id": "whiteco01",
+      "similar_players": [
+        "simonan01",
+        "reaveau01",
+        "herroty01"
+      ]
+    },
+    {
+      "player_id": "whitede01",
+      "similar_players": [
+        "monkma01",
+        "bridgmi01",
+        "reaveau01"
+      ]
+    },
+    {
+      "player_id": "wiggian01",
+      "similar_players": [
+        "beaslma01",
+        "huntede01",
+        "gordoaa01"
+      ]
+    },
+    {
+      "player_id": "willija06",
+      "similar_players": [
+        "halibty01",
+        "foxde01",
+        "gilgesh01"
+      ]
+    },
+    {
+      "player_id": "willima07",
+      "similar_players": [
+        "zubaciv01",
+        "sengual01",
+        "willizi01"
+      ]
+    },
+    {
+      "player_id": "willizi01",
+      "similar_players": [
+        "antetgi01",
+        "willima07",
+        "sengual01"
+      ]
+    },
+    {
+      "player_id": "youngtr01",
+      "similar_players": [
+        "cunnica01",
+        "hardeja01",
+        "ballla01"
+      ]
+    },
+    {
+      "player_id": "zubaciv01",
+      "similar_players": [
+        "willima07",
+        "sengual01",
+        "antetgi01"
+      ]
+    }
+  ]
+}

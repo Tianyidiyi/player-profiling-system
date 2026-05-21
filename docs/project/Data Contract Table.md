@@ -9,6 +9,18 @@
 | stats.points | float | 场均得分 |
 | stats.assists | float | 场均助攻 |
 | stats.rebounds | float | 场均篮板 |
+| position | string | 场上位置 |
+| age | int | 年龄 |
+| games_played | int | 出场场次 |
+| minutes | float | 场均上场时间 |
+| fg_pct | float | 投篮命中率 |
+| three_pct | float | 三分命中率 |
+| ft_pct | float | 罚球命中率 |
+| offensive_rebounds | float | 场均前场篮板 |
+| defensive_rebounds | float | 场均后场篮板 |
+| steals | float | 场均抢断 |
+| blocks | float | 场均盖帽 |
+| turnovers | float | 场均失误 |
 
 ### 存放位置
 
@@ -40,7 +52,19 @@ data/processed/players.csv
         "points": 28.4,
         "assists": 7.2,
         "rebounds": 8.9
-      }
+      },
+      "position": "PG",
+      "age": 26,
+      "games_played": 76,
+      "minutes": 34.2,
+      "fg_pct": 0.519,
+      "three_pct": 0.375,
+      "ft_pct": 0.898,
+      "offensive_rebounds": 0.9,
+      "defensive_rebounds": 4.1,
+      "steals": 1.7,
+      "blocks": 1.0,
+      "turnovers": 2.4
     }
   ]
 }
@@ -49,8 +73,8 @@ data/processed/players.csv
 ### CSV 示例
 
 ```csv
-player_id,name,team,season,points,assists,rebounds
-real_001,Sample Star A,Demo Team,2024,28.4,7.2,8.9
+player_id,name,team,season,points,assists,rebounds,games_played,minutes,fg_pct,three_pct,ft_pct,offensive_rebounds,defensive_rebounds,steals,blocks,turnovers,position,age
+real_001,Sample Star A,Demo Team,2024,28.4,7.2,8.9,76,34.2,0.519,0.375,0.898,0.9,4.1,1.7,1.0,2.4,PG,26
 ```
 
 ---
@@ -60,7 +84,21 @@ real_001,Sample Star A,Demo Team,2024,28.4,7.2,8.9
 | 数据名称 | 类型 | 含义 |
 |----------|------|------|
 | player_id | string | 球员唯一标识 |
-| vector | array[float] | 球员能力特征向量（多维统计/工程特征） |
+| raw_stats | object | 用于建模的清洗后原始统计 |
+| derived_features | object | 标准分、位置编码与聚合能力评分 |
+| vector | array[float] | 25 维球员能力特征向量 |
+
+当前 `vector_order` 包含：
+
+```text
+points_zscore, assists_zscore, rebounds_zscore, games_played_zscore,
+minutes_zscore, fg_pct_zscore, three_pct_zscore, ft_pct_zscore,
+offensive_rebounds_zscore, defensive_rebounds_zscore, steals_zscore,
+blocks_zscore, turnovers_zscore_neg, age_zscore,
+position_guard, position_wing, position_big,
+offense_score, playmaking_score, rebounding_score, defense_score,
+shooting_score, durability_score, ball_security_score, versatility_score
+```
 
 ---
 

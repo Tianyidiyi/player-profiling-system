@@ -41,6 +41,9 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/raw/bref_2025_per_game.html
+!data/processed/players.json
+!data/processed/players.csv
 !data/processed/*.sample.json
 !data/processed/*.sample.csv
 

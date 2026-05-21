@@ -40,6 +40,11 @@ def compare(player1: str, player2: str):
     return service.ok(service.compare(player1, player2))
 
 
+@app.get("/api/v1/players")
+def players():
+    return service.ok(service.players())
+
+
 @app.get("/api/v1/players/{player_id}")
 def player(player_id: str):
     return service.ok(service.player(player_id))
@@ -90,3 +95,8 @@ def profile(player_id: str):
 @app.get("/api/v1/players/{player_id}/dashboard")
 def dashboard(player_id: str):
     return service.ok(service.get_dashboard(player_id))
+
+
+@app.get("/api/v1/analytics/overview")
+def analytics_overview():
+    return service.ok(service.analytics_overview())

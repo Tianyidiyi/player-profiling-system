@@ -1,0 +1,704 @@
+{
+  "embeddings": [
+    {
+      "player_id": "adebaba01",
+      "embedding": [
+        2.402135,
+        0.292326
+      ]
+    },
+    {
+      "player_id": "antetgi01",
+      "embedding": [
+        5.441426,
+        2.242674
+      ]
+    },
+    {
+      "player_id": "anunoog01",
+      "embedding": [
+        -0.113265,
+        -0.458443
+      ]
+    },
+    {
+      "player_id": "avdijde01",
+      "embedding": [
+        0.780004,
+        -0.821157
+      ]
+    },
+    {
+      "player_id": "ballla01",
+      "embedding": [
+        -1.49524,
+        1.716656
+      ]
+    },
+    {
+      "player_id": "banchpa01",
+      "embedding": [
+        1.025217,
+        0.778564
+      ]
+    },
+    {
+      "player_id": "banede01",
+      "embedding": [
+        -0.682433,
+        0.515716
+      ]
+    },
+    {
+      "player_id": "barnesc01",
+      "embedding": [
+        1.400539,
+        0.569835
+      ]
+    },
+    {
+      "player_id": "barrerj01",
+      "embedding": [
+        0.739446,
+        -0.333076
+      ]
+    },
+    {
+      "player_id": "bealbr01",
+      "embedding": [
+        -1.314909,
+        -0.960899
+      ]
+    },
+    {
+      "player_id": "beaslma01",
+      "embedding": [
+        -1.881288,
+        -3.194637
+      ]
+    },
+    {
+      "player_id": "bookede01",
+      "embedding": [
+        -1.503982,
+        2.23504
+      ]
+    },
+    {
+      "player_id": "braunch01",
+      "embedding": [
+        0.19231,
+        -1.567067
+      ]
+    },
+    {
+      "player_id": "bridgmi01",
+      "embedding": [
+        -0.883356,
+        -0.636007
+      ]
+    },
+    {
+      "player_id": "bridgmi02",
+      "embedding": [
+        0.407828,
+        -0.480138
+      ]
+    },
+    {
+      "player_id": "brownja02",
+      "embedding": [
+        0.141482,
+        0.562506
+      ]
+    },
+    {
+      "player_id": "brunsja01",
+      "embedding": [
+        -1.95555,
+        1.547322
+      ]
+    },
+    {
+      "player_id": "butleji01",
+      "embedding": [
+        0.32466,
+        -0.525728
+      ]
+    },
+    {
+      "player_id": "castlst01",
+      "embedding": [
+        -1.056969,
+        -2.507608
+      ]
+    },
+    {
+      "player_id": "clarkjo01",
+      "embedding": [
+        -2.094193,
+        -2.132775
+      ]
+    },
+    {
+      "player_id": "collijo01",
+      "embedding": [
+        1.80046,
+        -0.837826
+      ]
+    },
+    {
+      "player_id": "cunnica01",
+      "embedding": [
+        -0.398573,
+        3.356846
+      ]
+    },
+    {
+      "player_id": "curryst01",
+      "embedding": [
+        -1.8501,
+        1.808426
+      ]
+    },
+    {
+      "player_id": "davisan02",
+      "embedding": [
+        4.635898,
+        0.906815
+      ]
+    },
+    {
+      "player_id": "derozde01",
+      "embedding": [
+        -1.006963,
+        0.128901
+      ]
+    },
+    {
+      "player_id": "doncilu01",
+      "embedding": [
+        0.287226,
+        3.721247
+      ]
+    },
+    {
+      "player_id": "duranke01",
+      "embedding": [
+        0.406362,
+        1.973562
+      ]
+    },
+    {
+      "player_id": "edwaran01",
+      "embedding": [
+        -0.742119,
+        2.168103
+      ]
+    },
+    {
+      "player_id": "embiijo01",
+      "embedding": [
+        1.230163,
+        0.452185
+      ]
+    },
+    {
+      "player_id": "foxde01",
+      "embedding": [
+        -0.856991,
+        1.950435
+      ]
+    },
+    {
+      "player_id": "garlada01",
+      "embedding": [
+        -2.40178,
+        0.447223
+      ]
+    },
+    {
+      "player_id": "georgke01",
+      "embedding": [
+        -2.219109,
+        -0.72938
+      ]
+    },
+    {
+      "player_id": "georgpa01",
+      "embedding": [
+        -0.834313,
+        0.428734
+      ]
+    },
+    {
+      "player_id": "gilgesh01",
+      "embedding": [
+        -0.48111,
+        3.043567
+      ]
+    },
+    {
+      "player_id": "gordoaa01",
+      "embedding": [
+        -0.117112,
+        -2.825617
+      ]
+    },
+    {
+      "player_id": "greenja05",
+      "embedding": [
+        -1.423296,
+        -0.272548
+      ]
+    },
+    {
+      "player_id": "grimequ01",
+      "embedding": [
+        -1.030855,
+        -2.43175
+      ]
+    },
+    {
+      "player_id": "halibty01",
+      "embedding": [
+        -1.733966,
+        0.872981
+      ]
+    },
+    {
+      "player_id": "hardeja01",
+      "embedding": [
+        -1.168709,
+        3.857031
+      ]
+    },
+    {
+      "player_id": "herroty01",
+      "embedding": [
+        -1.195985,
+        1.335067
+      ]
+    },
+    {
+      "player_id": "holmgch01",
+      "embedding": [
+        2.32972,
+        -2.864893
+      ]
+    },
+    {
+      "player_id": "huntede01",
+      "embedding": [
+        -1.302239,
+        -2.82532
+      ]
+    },
+    {
+      "player_id": "ingrabr01",
+      "embedding": [
+        -0.482802,
+        0.981299
+      ]
+    },
+    {
+      "player_id": "irvinky01",
+      "embedding": [
+        -1.153653,
+        1.539358
+      ]
+    },
+    {
+      "player_id": "iveyja01",
+      "embedding": [
+        -0.949262,
+        -1.317441
+      ]
+    },
+    {
+      "player_id": "jacksja02",
+      "embedding": [
+        0.784613,
+        -0.893152
+      ]
+    },
+    {
+      "player_id": "jamesle01",
+      "embedding": [
+        1.09494,
+        3.057539
+      ]
+    },
+    {
+      "player_id": "johnsca02",
+      "embedding": [
+        -1.145375,
+        -1.056441
+      ]
+    },
+    {
+      "player_id": "johnsja05",
+      "embedding": [
+        2.668231,
+        1.170885
+      ]
+    },
+    {
+      "player_id": "jokicni01",
+      "embedding": [
+        3.962907,
+        5.029346
+      ]
+    },
+    {
+      "player_id": "kuminjo01",
+      "embedding": [
+        0.04342,
+        -3.975262
+      ]
+    },
+    {
+      "player_id": "kuzmaky01",
+      "embedding": [
+        0.368881,
+        -2.532428
+      ]
+    },
+    {
+      "player_id": "lavinza01",
+      "embedding": [
+        -1.289991,
+        0.904449
+      ]
+    },
+    {
+      "player_id": "leonaka01",
+      "embedding": [
+        -0.04257,
+        0.089616
+      ]
+    },
+    {
+      "player_id": "lillada01",
+      "embedding": [
+        -1.817241,
+        2.588116
+      ]
+    },
+    {
+      "player_id": "markkla01",
+      "embedding": [
+        -0.37805,
+        -1.91906
+      ]
+    },
+    {
+      "player_id": "mathube01",
+      "embedding": [
+        -0.37606,
+        -2.314102
+      ]
+    },
+    {
+      "player_id": "maxeyty01",
+      "embedding": [
+        -2.161413,
+        2.436336
+      ]
+    },
+    {
+      "player_id": "mccaija01",
+      "embedding": [
+        -2.518571,
+        -3.379959
+      ]
+    },
+    {
+      "player_id": "mccolcj01",
+      "embedding": [
+        -1.069642,
+        -0.708046
+      ]
+    },
+    {
+      "player_id": "millebr02",
+      "embedding": [
+        -1.11825,
+        0.039266
+      ]
+    },
+    {
+      "player_id": "mitchdo01",
+      "embedding": [
+        -1.401,
+        0.517426
+      ]
+    },
+    {
+      "player_id": "mobleev01",
+      "embedding": [
+        3.390315,
+        -1.248669
+      ]
+    },
+    {
+      "player_id": "monkma01",
+      "embedding": [
+        -1.653987,
+        -0.388454
+      ]
+    },
+    {
+      "player_id": "moranja01",
+      "embedding": [
+        -1.449097,
+        1.32497
+      ]
+    },
+    {
+      "player_id": "murphtr02",
+      "embedding": [
+        -0.701569,
+        -0.037565
+      ]
+    },
+    {
+      "player_id": "murrade01",
+      "embedding": [
+        -0.995596,
+        1.933992
+      ]
+    },
+    {
+      "player_id": "murraja01",
+      "embedding": [
+        -1.644965,
+        1.308569
+      ]
+    },
+    {
+      "player_id": "oubreke01",
+      "embedding": [
+        0.736552,
+        -1.351097
+      ]
+    },
+    {
+      "player_id": "poolejo01",
+      "embedding": [
+        -2.398143,
+        0.109191
+      ]
+    },
+    {
+      "player_id": "portemi01",
+      "embedding": [
+        1.123417,
+        -1.651982
+      ]
+    },
+    {
+      "player_id": "porzikr01",
+      "embedding": [
+        1.15585,
+        -2.108612
+      ]
+    },
+    {
+      "player_id": "powelno01",
+      "embedding": [
+        -1.713231,
+        -0.575343
+      ]
+    },
+    {
+      "player_id": "quickim01",
+      "embedding": [
+        -2.391235,
+        -1.639365
+      ]
+    },
+    {
+      "player_id": "randlju01",
+      "embedding": [
+        0.855568,
+        -0.184079
+      ]
+    },
+    {
+      "player_id": "reaveau01",
+      "embedding": [
+        -1.474349,
+        0.850749
+      ]
+    },
+    {
+      "player_id": "sabondo01",
+      "embedding": [
+        5.134351,
+        1.101478
+      ]
+    },
+    {
+      "player_id": "sengual01",
+      "embedding": [
+        3.839778,
+        -0.318995
+      ]
+    },
+    {
+      "player_id": "sextoco01",
+      "embedding": [
+        -2.078951,
+        -1.414747
+      ]
+    },
+    {
+      "player_id": "sharpsh01",
+      "embedding": [
+        -0.885647,
+        -1.435613
+      ]
+    },
+    {
+      "player_id": "siakapa01",
+      "embedding": [
+        1.253343,
+        -0.927437
+      ]
+    },
+    {
+      "player_id": "simonan01",
+      "embedding": [
+        -2.733566,
+        -0.402358
+      ]
+    },
+    {
+      "player_id": "suggsja01",
+      "embedding": [
+        -1.61601,
+        -0.753657
+      ]
+    },
+    {
+      "player_id": "tatumja01",
+      "embedding": [
+        0.867687,
+        2.437961
+      ]
+    },
+    {
+      "player_id": "thomaca02",
+      "embedding": [
+        -2.135725,
+        -0.641872
+      ]
+    },
+    {
+      "player_id": "townska01",
+      "embedding": [
+        3.841783,
+        1.502052
+      ]
+    },
+    {
+      "player_id": "turnemy01",
+      "embedding": [
+        1.43506,
+        -2.127846
+      ]
+    },
+    {
+      "player_id": "vassede01",
+      "embedding": [
+        -1.401985,
+        -1.603832
+      ]
+    },
+    {
+      "player_id": "vucevni01",
+      "embedding": [
+        2.724776,
+        -0.653159
+      ]
+    },
+    {
+      "player_id": "wagnefr01",
+      "embedding": [
+        -0.335042,
+        0.799939
+      ]
+    },
+    {
+      "player_id": "washipj01",
+      "embedding": [
+        1.339393,
+        -1.438103
+      ]
+    },
+    {
+      "player_id": "wembavi01",
+      "embedding": [
+        4.184129,
+        1.248655
+      ]
+    },
+    {
+      "player_id": "whiteco01",
+      "embedding": [
+        -2.103586,
+        0.083288
+      ]
+    },
+    {
+      "player_id": "whitede01",
+      "embedding": [
+        -0.953176,
+        -0.51552
+      ]
+    },
+    {
+      "player_id": "wiggian01",
+      "embedding": [
+        -0.263504,
+        -1.747182
+      ]
+    },
+    {
+      "player_id": "willija06",
+      "embedding": [
+        -0.347099,
+        0.575754
+      ]
+    },
+    {
+      "player_id": "willima07",
+      "embedding": [
+        5.14823,
+        -2.984614
+      ]
+    },
+    {
+      "player_id": "willizi01",
+      "embedding": [
+        2.914526,
+        -0.271488
+      ]
+    },
+    {
+      "player_id": "youngtr01",
+      "embedding": [
+        -2.685314,
+        4.076508
+      ]
+    },
+    {
+      "player_id": "zubaciv01",
+      "embedding": [
+        7.197432,
+        -1.696155
+      ]
+    }
+  ]
+}

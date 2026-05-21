@@ -11,3 +11,8 @@ def get_player(player_id: str):
         return None
 
     return result["data"]
+
+
+def list_players():
+    result = DataSwitcher.get_all_players()
+    return sorted(result["data"], key=lambda item: item["player_id"])

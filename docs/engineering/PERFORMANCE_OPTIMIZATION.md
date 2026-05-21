@@ -25,9 +25,19 @@ GET /api/v1/players/{player_id}/dashboard
 GET /api/v1/players/{player_id}/profile
 ```
 
+全量可视化初始化可以请求：
+
+```text
+GET /api/v1/analytics/overview
+```
+
 ### Mock / Real 数据切换
 
 `DataSwitcher` 支持真实数据优先，mock 数据兜底，便于联调早期不依赖完整数据库。
+
+### 模型结果文件缓存
+
+`services/ml_service.py` 对特征向量和分析结果文件做了 `lru_cache` 级别缓存，避免每次请求都重复读取磁盘文件。
 
 ### 健康检查
 
@@ -49,13 +59,15 @@ GET /api/v1/players/{player_id}/profile
 | 健康检查响应时间 | < 50ms |
 | 单个原子接口响应时间 | < 100ms |
 | Dashboard 聚合接口响应时间 | < 300ms |
+| Analytics Overview 接口响应时间 | < 400ms |
 | 404 错误处理 | 稳定返回 |
-| 前端首屏数据请求数 | 尽量 <= 3 |
+| 前端首屏数据请求数 | 尽量 <= 1 |
 
 ## 5. 示例测试命令
 
 ```bash
 curl -s http://127.0.0.1:8000/api/v1/health
-curl -s http://127.0.0.1:8000/api/v1/players/123/profile
-curl -s "http://127.0.0.1:8000/api/v1/players/compare?player1=123&player2=456"
+curl -s http://127.0.0.1:8000/api/v1/players/adebaba01/profile
+curl -s "http://127.0.0.1:8000/api/v1/players/compare?player1=adebaba01&player2=antetgi01"
+curl -s http://127.0.0.1:8000/api/v1/analytics/overview
 ```

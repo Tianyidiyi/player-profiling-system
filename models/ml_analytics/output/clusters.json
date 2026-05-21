@@ -1,0 +1,404 @@
+{
+  "clusters": [
+    {
+      "player_id": "adebaba01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "antetgi01",
+      "cluster_id": 1
+    },
+    {
+      "player_id": "anunoog01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "avdijde01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "ballla01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "banchpa01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "banede01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "barnesc01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "barrerj01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "bealbr01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "beaslma01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "bookede01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "braunch01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "bridgmi01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "bridgmi02",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "brownja02",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "brunsja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "butleji01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "castlst01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "clarkjo01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "collijo01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "cunnica01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "curryst01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "davisan02",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "derozde01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "doncilu01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "duranke01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "edwaran01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "embiijo01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "foxde01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "garlada01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "georgke01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "georgpa01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "gilgesh01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "gordoaa01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "greenja05",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "grimequ01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "halibty01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "hardeja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "herroty01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "holmgch01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "huntede01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "ingrabr01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "irvinky01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "iveyja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "jacksja02",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "jamesle01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "johnsca02",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "johnsja05",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "jokicni01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "kuminjo01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "kuzmaky01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "lavinza01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "leonaka01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "lillada01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "markkla01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "mathube01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "maxeyty01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "mccaija01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "mccolcj01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "millebr02",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "mitchdo01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "mobleev01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "monkma01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "moranja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "murphtr02",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "murrade01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "murraja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "oubreke01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "poolejo01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "portemi01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "porzikr01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "powelno01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "quickim01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "randlju01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "reaveau01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "sabondo01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "sengual01",
+      "cluster_id": 1
+    },
+    {
+      "player_id": "sextoco01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "sharpsh01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "siakapa01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "simonan01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "suggsja01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "tatumja01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "thomaca02",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "townska01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "turnemy01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "vassede01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "vucevni01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "wagnefr01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "washipj01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "wembavi01",
+      "cluster_id": 0
+    },
+    {
+      "player_id": "whiteco01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "whitede01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "wiggian01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "willija06",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "willima07",
+      "cluster_id": 1
+    },
+    {
+      "player_id": "willizi01",
+      "cluster_id": 1
+    },
+    {
+      "player_id": "youngtr01",
+      "cluster_id": 2
+    },
+    {
+      "player_id": "zubaciv01",
+      "cluster_id": 1
+    }
+  ]
+}

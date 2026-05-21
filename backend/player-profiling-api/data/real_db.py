@@ -7,6 +7,21 @@ from typing import Any, Optional
 
 
 REQUIRED_STATS = ("points", "assists", "rebounds")
+EXTENDED_FIELDS = (
+    "position",
+    "age",
+    "games_played",
+    "minutes",
+    "fg_pct",
+    "three_pct",
+    "ft_pct",
+    "offensive_rebounds",
+    "defensive_rebounds",
+    "steals",
+    "blocks",
+    "turnovers",
+)
+INTEGER_FIELDS = {"age", "games_played"}
 
 
 def _project_root() -> Path:
@@ -50,6 +65,13 @@ def _normalize_player(row: dict[str, Any]) -> Optional[dict[str, Any]]:
             normalized["name"] = str(row["name"])
         if row.get("team"):
             normalized["team"] = str(row["team"])
+        if row.get("position"):
+            normalized["position"] = str(row["position"])
+
+        for field in EXTENDED_FIELDS:
+            if field == "position" or row.get(field) in {None, ""}:
+                continue
+            normalized[field] = int(float(row[field])) if field in INTEGER_FIELDS else float(row[field])
 
         return normalized
     except (KeyError, TypeError, ValueError):

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player Profiling Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">SportsVis / D Block</p>
+          <h1>Player Profiling Dashboard</h1>
+          <p class="hero-copy">
+            基于 100 名球员、25 维特征向量和 C 块分析结果，
+            展示进攻、防守、投射、篮板、耐久度与相似球员关系。
+          </p>
+        </div>
+        <div class="hero-actions">
+          <label class="field">
+            <span>API Base URL</span>
+            <input id="api-base" type="text" value="http://127.0.0.1:8000/api/v1" />
+          </label>
+          <button id="reload-button" class="primary-button">加载数据</button>
+        </div>
+      </header>
+
+      <section class="control-bar panel">
+        <label class="field">
+          <span>主球员</span>
+          <select id="player-select"></select>
+        </label>
+        <label class="field">
+          <span>对比球员</span>
+          <select id="compare-select"></select>
+        </label>
+        <div class="status-box">
+          <span class="status-label">状态</span>
+          <strong id="status-text">等待加载</strong>
+        </div>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="panel player-card" id="player-card"></section>
+        <section class="panel" id="radar-panel">
+          <div class="panel-heading">
+            <h2>能力评分雷达图</h2>
+            <p>8 项聚合评分：进攻、组织、篮板、防守、投射、耐久度、控球、多面性</p>
+          </div>
+          <svg id="radar-chart" viewBox="0 0 420 320"></svg>
+        </section>
+        <section class="panel" id="scatter-panel">
+          <div class="panel-heading">
+            <h2>风格空间散点图</h2>
+            <p>25 维特征降维后的二维 embedding + cluster 分群</p>
+          </div>
+          <svg id="scatter-chart" viewBox="0 0 520 340"></svg>
+        </section>
+        <section class="panel" id="trend-panel">
+          <div class="panel-heading">
+            <h2>表现趋势折线图</h2>
+            <p>基于 C 块生成的趋势序列</p>
+          </div>
+          <svg id="trend-chart" viewBox="0 0 520 300"></svg>
+        </section>
+        <section class="panel" id="similarity-panel">
+          <div class="panel-heading">
+            <h2>相似球员网络</h2>
+            <p>余弦相似度 Top-K 邻居</p>
+          </div>
+          <svg id="network-chart" viewBox="0 0 420 320"></svg>
+        </section>
+        <section class="panel" id="compare-panel">
+          <div class="panel-heading">
+            <h2>球员对比视图</h2>
+            <p>能力评分差值对比</p>
+          </div>
+          <svg id="compare-chart" viewBox="0 0 520 280"></svg>
+        </section>
+        <section class="panel explanation-panel">
+          <div class="panel-heading">
+            <h2>可解释性分析</h2>
+            <p>解释文本 + 最高评分能力 + 扩展原始统计</p>
+          </div>
+          <article id="explanation-card" class="explanation-card"></article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

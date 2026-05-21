@@ -38,6 +38,9 @@ class IntegrationService:
     def player(self, player_id: str):
         return self._get_valid_player(player_id)
 
+    def players(self):
+        return player_service.list_players()
+
     # =========================
     # 🧮 Feature
     # =========================
@@ -115,3 +118,10 @@ class IntegrationService:
         self._get_valid_player(p2)
 
         return ml_service.compare_players(p1, p2)
+
+    def analytics_overview(self):
+        return {
+            "players": player_service.list_players(),
+            "features": ml_service.get_all_features(),
+            "analytics": ml_service.get_analytics_overview(),
+        }
